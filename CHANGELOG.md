@@ -1,5 +1,23 @@
 # Changelog
 
+## 0.2.0
+
+### ⚠ BREAKING CHANGE* Raised the workspace minimum to Node.js 22
+* Node.js 22.13.0 or later is required by the root workspace.
+* **conventional-release:** Migrated to ESM and Node.js 22
+* **conventional-release:** Node.js 22.13.0 or later is required. Load the package and its CLI API with ES module imports or dynamic import().
+* **conventional-changelog:** Migrated to ESM and Node.js 22
+* **conventional-changelog:** Node.js 22.13.0 or later is required. Load the package with an ES module import or dynamic import().
+* **conventional-bump:** Migrated to ESM and Node.js 22
+* **conventional-bump:** Node.js 22.13.0 or later is required. Load the package with an ES module import or dynamic import().
+* **conventional-git:** Migrated to ESM and Node.js 22
+* **conventional-git:** Node.js 22.13.0 or later is required. Load the package with an ES module import or dynamic import().
+
+
+### Bug Fixes
+
+* **conventional-git:** Fixed declaration subpath exports ([cc06ea9](https://github.com/modulify/conventional/commit/cc06ea9916d81f92a419c174021b0efa9c5d5fd5))
+
 ## 0.1.3
 
 ### Features
