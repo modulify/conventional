@@ -36,7 +36,7 @@
     "husky": "^9.1.7",
     "tslib": "^2.9.1",
     "tsx": "^4.23.16",
-    "typescript": "^5.9.3",
+    "typescript": "^6.0.3",
     "typescript-eslint": "^8.77.0",
     "unplugin-dts": "^1.1.2",
     "vite": "^8.4.5",
