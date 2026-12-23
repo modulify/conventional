@@ -25,14 +25,11 @@ export default mergeConfig(common, defineConfig({
   build: {
     lib: {
       name,
-      formats: ['es', 'cjs'],
+      formats: ['es'],
       entry: {
         'index': resolve(__dirname, './src/index.ts'),
       },
-      fileName: (format, name) => `${name}.${{
-        es: 'mjs',
-        cjs: 'cjs',
-      }[format as 'es' | 'cjs']}`,
+      fileName: (_format, name) => `${name}.mjs`,
     },
     minify: false,
     rollupOptions: {

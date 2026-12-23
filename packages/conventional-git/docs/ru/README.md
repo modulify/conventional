@@ -3,6 +3,8 @@
 Тонкая обертка над git, которая добавляет парсинг conventional-коммитов и помощники для семантических тегов.
 
 [![codecov](https://codecov.io/gh/modulify/conventional/branch/main/graph/badge.svg?flag=conventional-git)](https://codecov.io/gh/modulify/conventional?flags[0]=conventional-git)
+[![Node.js 22.13.0+](https://img.shields.io/badge/Node.js-22.13.0%2B-339933?logo=nodedotjs&logoColor=white)](https://nodejs.org/en/download)
+[![ESM only](https://img.shields.io/badge/Modules-ESM%20only-3178c6)](https://nodejs.org/api/esm.html)
 
 [🌐 Translations](../INDEX.md)
 
@@ -10,6 +12,8 @@
 - Спецификация: https://www.conventionalcommits.org/en/v1.0.0/
 
 ## Установка
+
+Требуется Node.js 22.13.0 или новее. Пакет поставляется только в формате ESM.
 
 - npm: `npm i @modulify/conventional-git`
 - yarn: `yarn add @modulify/conventional-git`
