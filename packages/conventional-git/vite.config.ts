@@ -32,7 +32,7 @@ export default mergeConfig(common, defineConfig({
       fileName: (_format, name) => `${name}.mjs`,
     },
     minify: false,
-    rollupOptions: {
+    rolldownOptions: {
       external: [
         /node:[a-zA-Z]*/,
         ...Object.keys(dependencies),
