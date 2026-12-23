@@ -728,7 +728,7 @@ __metadata:
     "@types/semver": "npm:^7.8.0"
     semver: "npm:^7.8.6"
     tslib: "npm:^2.9.1"
-    typescript: "npm:^5.9.3"
+    typescript: "npm:^6.0.3"
     unplugin-dts: "npm:^1.1.2"
     vite: "npm:^8.4.5"
     vitest: "npm:^5.1.2"
@@ -754,7 +754,7 @@ __metadata:
     "@types/semver": "npm:^7.8.0"
     nunjucks: "npm:^3.2.4"
     tslib: "npm:^2.9.1"
-    typescript: "npm:^5.9.3"
+    typescript: "npm:^6.0.3"
     unplugin-dts: "npm:^1.1.2"
     vite: "npm:^8.4.5"
     vitest: "npm:^5.1.2"
@@ -775,7 +775,7 @@ __metadata:
     "@types/semver": "npm:^7.8.0"
     semver: "npm:^7.8.6"
     tslib: "npm:^2.9.1"
-    typescript: "npm:^5.9.3"
+    typescript: "npm:^6.0.3"
     unplugin-dts: "npm:^1.1.2"
     vite: "npm:^8.4.5"
     vitest: "npm:^5.1.2"
@@ -799,11 +799,11 @@ __metadata:
     "@types/node": "npm:^25.9.13"
     "@types/semver": "npm:^7.8.0"
     "@types/yargs": "npm:^17.0.35"
-    chalk: "npm:^5.6.2"
+    chalk: "npm:^6.0.1"
     figures: "npm:^6.1.0"
     semver: "npm:^7.8.6"
     tslib: "npm:^2.9.1"
-    typescript: "npm:^5.9.3"
+    typescript: "npm:^6.0.3"
     unplugin-dts: "npm:^1.1.2"
     vite: "npm:^8.4.5"
     vitest: "npm:^5.1.2"
@@ -845,7 +845,7 @@ __metadata:
     semver: "npm:^7.8.6"
     tslib: "npm:^2.9.1"
     tsx: "npm:^4.23.16"
-    typescript: "npm:^5.9.3"
+    typescript: "npm:^6.0.3"
     typescript-eslint: "npm:^8.77.0"
     unplugin-dts: "npm:^1.1.2"
     vite: "npm:^8.4.5"
@@ -1600,10 +1600,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"chalk@npm:^5.6.2":
-  version: 5.6.2
-  resolution: "chalk@npm:5.6.2"
-  checksum: 10/1b2f48f6fba1370670d5610f9cd54c391d6ede28f4b7062dd38244ea5768777af72e5be6b74fb6c6d54cb84c4a2dff3f3afa9b7cb5948f7f022cfd3d087989e0
+"chalk@npm:^6.0.1":
+  version: 6.0.1
+  resolution: "chalk@npm:6.0.1"
+  checksum: 10/1457692e6327f299da7d7cd6a7774fe1de25bda6c0e33791901d6762a6c0f2409bd3d92bf7695519825c2fbb405c104a0a73fd489e4e9f88af3ef2a1d97455c9
   languageName: node
   linkType: hard
 
@@ -3221,23 +3221,23 @@ __metadata:
   languageName: node
   linkType: hard
 
-"typescript@npm:^5.9.3":
-  version: 5.9.3
-  resolution: "typescript@npm:5.9.3"
+"typescript@npm:^6.0.3":
+  version: 6.0.3
+  resolution: "typescript@npm:6.0.3"
   bin:
     tsc: bin/tsc
     tsserver: bin/tsserver
-  checksum: 10/c089d9d3da2729fd4ac517f9b0e0485914c4b3c26f80dc0cffcb5de1719a17951e92425d55db59515c1a7ddab65808466debb864d0d56dcf43f27007d0709594
+  checksum: 10/0ef2357a4cffd916b52b683a021cdab0f81eea4e9aa35f2d254581c9a5106da02224e3392e1b0ed42b7a48f80c966e5f52b8e1a27941fa0523c1705a9c2e0330
   languageName: node
   linkType: hard
 
-"typescript@patch:typescript@npm%3A^5.9.3#optional!builtin<compat/typescript>":
-  version: 5.9.3
-  resolution: "typescript@patch:typescript@npm%3A5.9.3#optional!builtin<compat/typescript>::version=5.9.3&hash=5786d5"
+"typescript@patch:typescript@npm%3A^6.0.3#optional!builtin<compat/typescript>":
+  version: 6.0.3
+  resolution: "typescript@patch:typescript@npm%3A6.0.3#optional!builtin<compat/typescript>::version=6.0.3&hash=5786d5"
   bin:
     tsc: bin/tsc
     tsserver: bin/tsserver
-  checksum: 10/696e1b017bc2635f4e0c94eb4435357701008e2f272f553d06e35b494b8ddc60aa221145e286c28ace0c89ee32827a28c2040e3a69bdc108b1a5dc8fb40b72e3
+  checksum: 10/22b67a18dafedf9b1468b64ca20d9aa02ea61d449b65413d8aa6552aeb63f52ef369e86beb25b6b4c91a803d9726ee5c196f391a9b64201263263410a4223ee6
   languageName: node
   linkType: hard
 
