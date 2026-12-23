@@ -320,10 +320,9 @@ function parseMeta<
 ) {
   let field: FieldParseResult<TFields> | null = null
   let parsed = false
-  let line = ''
 
   while (content.cursor < content.lines.length) {
-    line = content.lines[content.cursor]
+    const line = content.lines[content.cursor]
     const token = parser(line)
 
     if (token) {
@@ -366,7 +365,6 @@ function parseNotes<
   if (content.cursor >= content.lines.length) return false
 
   let line = content.lines[content.cursor]
-  let references: CommitReference[] = []
 
   const matches = line.match(patterns.notes)
   if (matches) {
@@ -384,7 +382,7 @@ function parseNotes<
       if (parseNotes(commit, content, patterns, parser)) return true
 
       line = content.lines[content.cursor]
-      references = parseReferences(line, patterns)
+      const references = parseReferences(line, patterns)
 
       if (references.length) {
         commit.references.push(...references)
