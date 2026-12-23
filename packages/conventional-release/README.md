@@ -4,6 +4,8 @@ Release-core package for conventional workflows.
 
 [![npm version](https://img.shields.io/npm/v/%40modulify%2Fconventional-release?label=npm)](https://www.npmjs.com/package/@modulify/conventional-release)
 [![codecov](https://codecov.io/gh/modulify/conventional/branch/main/graph/badge.svg?flag=conventional-release)](https://codecov.io/gh/modulify/conventional?flags[0]=conventional-release)
+[![Node.js 22.13.0+](https://img.shields.io/badge/Node.js-22.13.0%2B-339933?logo=nodedotjs&logoColor=white)](https://nodejs.org/en/download)
+[![ESM only](https://img.shields.io/badge/Modules-ESM%20only-3178c6)](https://nodejs.org/api/esm.html)
 
 [🌐 Translations](https://github.com/modulify/conventional/blob/main/packages/conventional-release/docs/INDEX.md)
 
@@ -35,6 +37,8 @@ The intended layering is:
 - higher-level tools can add publishing, hosting, or CI-specific orchestration on top
 
 ## Installation
+
+Requires Node.js 22.13.0 or later. The package is distributed as ESM only.
 
 ```bash
 yarn add -D @modulify/conventional-release

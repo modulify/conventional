@@ -35,6 +35,7 @@ export default mergeConfig(common, defineConfig({
   build: {
     lib: {
       name,
+      formats: ['es'],
       entry: {
         'cli': resolve(__dirname, './src/cli.ts'),
         'index': resolve(__dirname, './src/index.ts'),
@@ -43,30 +44,17 @@ export default mergeConfig(common, defineConfig({
     minify: false,
     rolldownOptions: {
       external: isExternal,
-      output: [
-        {
-          assetFileNames: 'dist/assets/[name]-[hash][extname]',
-          dir: join(__dirname),
-          entryFileNames: ({ name }) => name === 'cli'
-              ? 'bin/cli.mjs'
-              : 'dist/[name].mjs',
-          exports: 'named',
-          format: 'es',
-          preserveModules: true,
-          preserveModulesRoot: 'src',
-        },
-        {
-          assetFileNames: 'dist/assets/[name]-[hash][extname]',
-          dir: join(__dirname),
-          entryFileNames: ({ name }) => name === 'cli'
-            ? 'bin/cli.cjs'
-            : 'dist/[name].cjs',
-          exports: 'named',
-          format: 'cjs',
-          preserveModules: true,
-          preserveModulesRoot: 'src',
-        },
-      ],
+      output: {
+        assetFileNames: 'dist/assets/[name]-[hash][extname]',
+        dir: join(__dirname),
+        entryFileNames: ({ name }) => name === 'cli'
+            ? 'bin/cli.mjs'
+            : 'dist/[name].mjs',
+        exports: 'named',
+        format: 'es',
+        preserveModules: true,
+        preserveModulesRoot: 'src',
+      },
     },
   },
 

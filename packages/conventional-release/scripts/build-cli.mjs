@@ -12,7 +12,6 @@ const root = dirname(dirname(fileURLToPath(import.meta.url)))
 const bin = join(root, 'bin')
 const dist = join(root, 'dist')
 const esmFile = join(bin, 'index.js')
-const cjsFile = join(bin, 'index.cjs')
 
 if (process.argv.includes('--prepare')) {
   rmSync(bin, { recursive: true, force: true })
@@ -59,33 +58,4 @@ try {
   await exit(1)
 }
 `)
-writeFileSync(cjsFile, `#!/usr/bin/env node
-
-const { main } = require('./cli.cjs')
-
-function flush (stream) {
-  return new Promise((resolve) => {
-    if (!stream.writable) {
-      resolve()
-      return
-    }
-
-    stream.write('', () => resolve())
-  })
-}
-
-async function exit (code) {
-  process.exitCode = code
-  await Promise.all([
-    flush(process.stdout),
-    flush(process.stderr),
-  ])
-  process.exit(code)
-}
-
-Promise.resolve(main(process.argv))
-  .then(() => exit(0))
-  .catch(() => exit(1))
-`)
 chmodSync(esmFile, 0o755)
-chmodSync(cjsFile, 0o755)

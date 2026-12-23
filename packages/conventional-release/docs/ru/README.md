@@ -3,6 +3,8 @@
 Пакет release-core для conventional workflow.
 
 [![codecov](https://codecov.io/gh/modulify/conventional/branch/main/graph/badge.svg?flag=conventional-release)](https://codecov.io/gh/modulify/conventional?flags[0]=conventional-release)
+[![Node.js 22.13.0+](https://img.shields.io/badge/Node.js-22.13.0%2B-339933?logo=nodedotjs&logoColor=white)](https://nodejs.org/en/download)
+[![ESM only](https://img.shields.io/badge/Modules-ESM%20only-3178c6)](https://nodejs.org/api/esm.html)
 
 [🌐 Translations](../INDEX.md)
 
@@ -34,6 +36,8 @@
 - инструменты уровнем выше могут добавлять публикацию, хостинг или CI-специфичную оркестрацию поверх этого
 
 ## Установка
+
+Требуется Node.js 22.13.0 или новее. Пакет поставляется только в формате ESM.
 
 ```bash
 yarn add -D @modulify/conventional-release

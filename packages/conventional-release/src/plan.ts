@@ -14,9 +14,8 @@ import type {
 import type { Runtime } from './runtime'
 
 import { createChangesetTraverser } from '@modulify/conventional-git'
-import { read } from '@modulify/pkg'
+import { read, walk } from '@modulify/pkg'
 import { relative } from 'node:path'
-import { walk } from '@modulify/pkg'
 
 import { DEFAULT_RELEASE_MODE } from './constants'
 
