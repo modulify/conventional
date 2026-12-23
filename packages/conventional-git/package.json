@@ -33,7 +33,7 @@
     }
   },
   "dependencies": {
-    "@modulify/git-toolkit": "^0.0.3",
+    "@modulify/git-toolkit": "^0.1.1",
     "semver": "^7.8.6"
   },
   "devDependencies": {

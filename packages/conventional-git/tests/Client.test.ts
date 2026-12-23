@@ -1,4 +1,4 @@
-import type { AsyncStream } from '@modulify/git-toolkit/dist/stream'
+import type { AsyncStream } from '@modulify/git-toolkit/stream'
 
 import {
   afterEach,
