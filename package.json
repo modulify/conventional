@@ -38,8 +38,8 @@
     "tsx": "^4.23.16",
     "typescript": "^5.9.3",
     "typescript-eslint": "^8.77.0",
+    "unplugin-dts": "^1.1.2",
     "vite": "^8.4.5",
-    "vite-plugin-dts": "^4.5.4",
     "vitest": "^5.1.2"
   },
   "scripts": {
