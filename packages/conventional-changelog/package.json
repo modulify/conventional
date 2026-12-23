@@ -9,16 +9,18 @@
     "directory": "packages/conventional-changelog"
   },
   "engines": {
-    "node": ">=20.0.0"
+    "node": ">=22.13.0"
   },
   "exports": {
     ".": {
-      "types": "./dist/index.d.ts",
-      "import": "./dist/index.mjs",
-      "require": "./dist/index.cjs",
-      "default": "./dist/index.mjs"
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.mjs"
+      }
     },
-    "./dist/*": "./dist/*",
+    "./dist/*": {
+      "import": "./dist/*"
+    },
     "./types/*": "./types/*"
   },
   "types": "dist/index.d.ts",
@@ -65,7 +67,8 @@
     "release"
   ],
   "files": [
-    "dist",
+    "dist/**/*.mjs",
+    "dist/**/*.d.ts",
     "types",
     "LICENSE.md",
     "README.md"
