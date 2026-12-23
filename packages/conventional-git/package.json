@@ -21,7 +21,12 @@
     "./dist/*": {
       "import": "./dist/*"
     },
-    "./types/*": "./types/*"
+    "./types/*.d.ts": {
+      "types": "./types/*.d.ts"
+    },
+    "./types/*": {
+      "types": "./types/*.d.ts"
+    }
   },
   "types": "dist/index.d.ts",
   "peerDependencies": {
