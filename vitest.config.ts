@@ -1,10 +1,10 @@
 import { defineConfig } from 'vitest/config'
 import { join } from 'node:path'
 
-import { coverage } from './vitest.common'
+import { coverage } from './vitest.common.ts'
 
 export default defineConfig({
-    cacheDir: join(__dirname, 'artifacts/vite'),
+    cacheDir: join(import.meta.dirname, 'artifacts/vite'),
     test: {
         coverage: {
             ...coverage,

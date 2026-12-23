@@ -3,23 +3,15 @@ import {
   mergeConfig,
 } from 'vite'
 
-import {
-  join,
-  resolve,
-} from 'node:path'
+import { resolve } from 'node:path'
 
 import dts from 'unplugin-dts/vite'
 
-import common from './vite.config.common'
+import common from './vite.config.common.ts'
 
-import {
-  name,
-} from './package.json'
+import manifest from './package.json' with { type: 'json' }
 
-import {
-  dependencies,
-  peerDependencies,
-} from './package.json'
+const { dependencies, name, peerDependencies } = manifest
 
 const packages = [
   ...Object.keys(dependencies),
@@ -37,8 +29,8 @@ export default mergeConfig(common, defineConfig({
       name,
       formats: ['es'],
       entry: {
-        'cli': resolve(__dirname, './src/cli.ts'),
-        'index': resolve(__dirname, './src/index.ts'),
+        'cli': resolve(import.meta.dirname, './src/cli.ts'),
+        'index': resolve(import.meta.dirname, './src/index.ts'),
       },
     },
     minify: false,
@@ -46,7 +38,7 @@ export default mergeConfig(common, defineConfig({
       external: isExternal,
       output: {
         assetFileNames: 'dist/assets/[name]-[hash][extname]',
-        dir: join(__dirname),
+        dir: import.meta.dirname,
         entryFileNames: ({ name }) => name === 'cli'
             ? 'bin/cli.mjs'
             : 'dist/[name].mjs',

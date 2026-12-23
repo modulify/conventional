@@ -10,16 +10,11 @@ import {
 
 import dts from 'unplugin-dts/vite'
 
-import common from './vite.config.common'
+import common from './vite.config.common.ts'
 
-import {
-  name,
-} from './package.json'
+import manifest from './package.json' with { type: 'json' }
 
-import {
-  dependencies,
-  peerDependencies,
-} from './package.json'
+const { dependencies, name, peerDependencies } = manifest
 
 export default mergeConfig(common, defineConfig({
   build: {
@@ -27,7 +22,7 @@ export default mergeConfig(common, defineConfig({
       name,
       formats: ['es'],
       entry: {
-        'index': resolve(__dirname, './src/index.ts'),
+        'index': resolve(import.meta.dirname, './src/index.ts'),
       },
       fileName: (_format, name) => `${name}.mjs`,
     },
@@ -40,7 +35,7 @@ export default mergeConfig(common, defineConfig({
       ],
       output: {
         exports: 'named',
-        dir: join(__dirname, '/dist'),
+        dir: join(import.meta.dirname, '/dist'),
       },
     },
   },

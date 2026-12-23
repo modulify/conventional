@@ -2,12 +2,12 @@ import { defineConfig } from 'vite'
 import { join } from 'node:path'
 
 export default defineConfig({
-  cacheDir: join(__dirname, './artifacts/vite'),
+  cacheDir: join(import.meta.dirname, './artifacts/vite'),
   resolve: {
     alias: {
-      '@': join(__dirname, './src/'),
-      '~tests': join(__dirname, './tests/'),
-      '~types': join(__dirname, './types/'),
+      '@': join(import.meta.dirname, './src/'),
+      '~tests': join(import.meta.dirname, './tests/'),
+      '~types': join(import.meta.dirname, './types/'),
     },
   },
 })

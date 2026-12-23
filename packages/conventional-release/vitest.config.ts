@@ -1,21 +1,21 @@
 import { join } from 'node:path'
 import { mergeConfig } from 'vitest/config'
 
-import { coverage } from '../../vitest.common'
+import { coverage } from '../../vitest.common.ts'
 
-import common from './vite.config.common'
+import common from './vite.config.common.ts'
 
 export default mergeConfig(common, {
   resolve: {
     alias: {
-      '@modulify/conventional-bump': join(__dirname, '../conventional-bump/src/index.ts'),
-      '@modulify/conventional-changelog': join(__dirname, '../conventional-changelog/src/index.ts'),
-      '@modulify/conventional-git': join(__dirname, '../conventional-git/src/index.ts'),
+      '@modulify/conventional-bump': join(import.meta.dirname, '../conventional-bump/src/index.ts'),
+      '@modulify/conventional-changelog': join(import.meta.dirname, '../conventional-changelog/src/index.ts'),
+      '@modulify/conventional-git': join(import.meta.dirname, '../conventional-git/src/index.ts'),
     },
   },
   test: {
     server: {
-      deps: { cacheDir: join(__dirname, 'artifacts/vitest') },
+      deps: { cacheDir: join(import.meta.dirname, 'artifacts/vitest') },
     },
     coverage: {
       ...coverage,
